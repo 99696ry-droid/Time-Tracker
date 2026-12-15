@@ -1,0 +1,6 @@
+{
+  "name": "Time Tracker",
+  "description": "Track work sessions, projects, and daily productivity with live timers, manual time entries, and analytics synced across devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
